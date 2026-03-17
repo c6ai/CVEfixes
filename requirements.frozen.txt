@@ -67,7 +67,7 @@ prometheus-client==0.11.0
 prompt-toolkit==3.0.18
 protobuf==3.17.2
 ptyprocess==0.7.0
-pyasn1==0.4.8
+pyasn1==0.6.3
 pyasn1-modules==0.2.8
 pycparser==2.20
 PyDriller==2.0
@@ -93,7 +93,7 @@ smmap==4.0.0
 tensorboard==2.5.0
 tensorboard-data-server==0.6.1
 tensorboard-plugin-wit==1.8.0
-tensorflow==2.5.0
+tensorflow==2.12.1
 tensorflow-estimator==2.5.0
 termcolor==1.1.0
 terminado==0.10.0
